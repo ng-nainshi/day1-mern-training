@@ -1,3 +1,4 @@
-console.log("My Name is Nainshi");
-console.log("I am Learing MERN Stack");
-console.log("Today is Day1 Practical");
+const name="Nainshi Gautam";
+const course="Mern Stack";
+console.log("Hello , my name is"+name);
+console.log("I am enrolled in"+course);
